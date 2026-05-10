@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: stg_employees
+    description: "Cleaned and prepared employee data."
+    columns:
+      - name: name
+        description: "Full name of the employee."
+        tests:
+          - unique
+          - not_null
+      - name: department
+        description: "City department."
+        tests:
+          - not_null
+      - name: job_title
+        description: "Employee's job title."
+        tests:
+          - not_null

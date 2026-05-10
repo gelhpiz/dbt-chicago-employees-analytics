@@ -1,0 +1,21 @@
+name: 'chicago_employees'
+version: '1.0.0'
+config-version: 2
+
+profile: 'chicago_employees'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  chicago_employees:
+    staging:
+      +materialized: table
+    marts:
+      +materialized: table

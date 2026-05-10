@@ -1,0 +1,20 @@
+# Entornos virtuales
+.conda/
+venv/
+env/
+
+# dbt
+logs/
+dbt_packages/
+target/*.gpickle
+target/*.json
+target/*.msgpack
+!target/*.duckdb   # Incluir el archivo duckdb generado
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos locales
+.user.yml
+*.log

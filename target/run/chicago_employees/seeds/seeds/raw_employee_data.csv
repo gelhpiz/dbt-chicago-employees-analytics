@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "chicago_employees"."main"."raw_employee_data" ("Name" text,"Job Titles" text,"Department" text,"Full or Part-Time" text,"Salary or Hourly" text,"Typical Hours" integer,"Annual Salary" float8,"Hourly Rate" float8)
+  ;
+    -- dbt seed --
+    
+          COPY "chicago_employees"."main"."raw_employee_data" FROM 'I:\dbt_nyc_taxis\seeds\seeds\raw_employee_data.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
